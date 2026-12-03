@@ -1,5 +1,4 @@
 window.DATE_CONFIG = {
-  url: "",
-  key: "",
+  formEndpoint: "https://formspree.io/f/xyejggpw",
   publicUrl: "https://date-three-teal.vercel.app"
 };
